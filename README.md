@@ -7,7 +7,7 @@
 * 📊 Data Science graduate from Umm Al-Qura University with a GPA of 3.60/4.00 (Second-Class Honors).
 
 
-* 📍 Based in Makkah, Saudi Arabia.
+* 📍 Based in Saudi Arabia.
 
 
 * 💡 Believing that every number tells a story, turning complex data into clear insights and smart, data-driven decisions.
